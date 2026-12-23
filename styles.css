@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+:root {
+    --background-color: hsl(214 37% 4%);
+    --form-background-color: hsl(210 39% 7%);
+    --secondary-font-color: hsl(211 18% 68%);
+}
+
+* {
+    padding: none;
+    margin: 0;
+}
+
+body {
+    font-family: 'Orbitron', sans-serif;
+    margin: 1.5rem;
+    background-color: var(--background-color);
+    display: flex;
+    color: whitesmoke;
+    background-image: url(imgs/pattern-backdrop.svg);
+    background-repeat: no-repeat;
+    background-position: right top;
+}
+
+.firstHalf {
+    margin: 6rem;
+    margin-left: 6rem;
+    width: 30%;
+}
+
+.firstHalf p,
+.firstHalf .loading {
+    color: var(--secondary-font-color);
+}
+
+.neonCore {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.header {
+    font-size: 5rem;
+    margin-top: 3rem;
+    margin-bottom: 2rem;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.secondHalf {
+    margin: 3rem;
+    background-color: var(--form-background-color);
+    width: 25%;
+    padding: 2rem;
+    height: 75vh;
+    color: var(--secondary-font-color);
+    border: solid 1px var(--secondary-font-color);
+}
+
+.formHeader {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.formHeader> :nth-child(1) {
+    color: whitesmoke;
+}
+
+label {
+    display: block;
+    margin-top: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+input {
+    background: var(--background-color);
+    border: solid 2px var(--secondary-font-color);
+    width: 100%;
+    height: 2.5rem;
+}
